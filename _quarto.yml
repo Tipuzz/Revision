@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Final revision 0311"
+  navbar:
+    left:
+      - file: revision-0311.qmd
+        text: "Analysis"
+
+format:
+  html:
+    code-fold: true        # hide code by default, add Show/Hide button
+    code-summary: "Show code"
+    toc: true
+    toc-depth: 2
+
+execute:
+  warning: false
+  message: false
+
