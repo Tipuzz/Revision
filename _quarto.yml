@@ -6,7 +6,7 @@ website:
   title: "Final revision 0311"
   navbar:
     left:
-      - file: Index.qmd
+      - file:  index.qmd
         text: "Analysis"
 
 format:
